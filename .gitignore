@@ -1,0 +1,45 @@
+# Environnements virtuels
+.venv/
+venv/
+env/
+ENV/
+
+# Python (cache, builds, tests)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+eggs/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+/staticfiles/
+/media/
+
+# Variables d'environnement et secrets
+.env
+.env.*
+!.env.example
+
+# IDE & éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Système (Windows / macOS)
+Thumbs.db
+Desktop.ini
+.DS_Store
+
