@@ -1,22 +1,13 @@
-{% load static %}
-<!DOCTYPE html>
-<html lang="fr">
+{% extends "catalogue/base.html" %}
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Plateforme événements étudiants</title>
-    <link rel="stylesheet" href="{% static 'catalogue/style.css' %}">
-</head>
+{% block title %}Accueil{% endblock %}
 
-<body>
-    <main class="accueil">
+{% block content %}
+    <section class="accueil">
         <h1>Plateforme d'événements étudiants</h1>
         <p>
             Cette plateforme permet aux étudiants de publier des événements
             (soirées, conférences, tournois, sorties) et de s'y inscrire.
         </p>
-    </main>
-</body>
-
-</html>
+    </section>
+{% endblock %}

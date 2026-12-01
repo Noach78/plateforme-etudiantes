@@ -8,6 +8,43 @@ body {
     line-height: 1.6;
 }
 
+.site-header,
+.site-footer {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 1rem 2.5rem;
+    background-color: #ffffff;
+}
+
+.site-header {
+    border-radius: 10px 10px 0 0;
+}
+
+.site-header nav {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.site-header a {
+    color: #1e3a8a;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.site-header a:hover {
+    text-decoration: underline;
+}
+
+.site-footer {
+    border-top: 1px solid #e2e8f0;
+    border-radius: 0 0 10px 10px;
+    color: #334155;
+}
+
+.site-footer p {
+    margin: 0;
+}
+
 .accueil {
     max-width: 700px;
     margin: 4rem auto;
