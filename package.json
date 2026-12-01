@@ -1,0 +1,22 @@
+{
+  "name": "plateforme-etudiantes",
+  "version": "1.0.0",
+  "scripts": {
+    "build:css": "tailwindcss -i ./tailwind/input.css -o ./catalogue/static/catalogue/style.css --minify",
+    "watch:css": "tailwindcss -i ./tailwind/input.css -o ./catalogue/static/catalogue/style.css --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Noach78/plateforme-etudiantes.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Noach78/plateforme-etudiantes/issues"
+  },
+  "homepage": "https://github.com/Noach78/plateforme-etudiantes#readme",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  },
+  "private": true
+}
