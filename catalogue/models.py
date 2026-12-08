@@ -20,6 +20,7 @@ class Event(models.Model):
     description = models.TextField(blank=True, null=True)
     date = models.DateTimeField()
     location = models.CharField(max_length=200, blank=True)
+    capacity = models.PositiveIntegerField(default=0)
     category = models.ForeignKey(Category, on_delete=models.CASCADE)
     organizer = models.ForeignKey(Organizer, on_delete=models.CASCADE)
     
