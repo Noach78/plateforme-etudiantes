@@ -1,0 +1,22 @@
+{% extends "catalogue/base.html" %}
+
+{% block title %}Événements à venir{% endblock %}
+
+{% block content %}
+    <section class="mt-16">
+        <h1 class="font-title text-7xl font-bold">Événements à venir</h1>
+
+        <ul class="mt-4">
+            {% for event in events %}
+                <li class="bg-white rounded-lg p-3.5 mt-4">
+                    <h2 class="font-semibold">{{ event.title }}</h2>
+                    <p class="text-muted">{{ event.date|date:"d/m/Y H:i" }}</p>
+                    <p>{{ event.location|default:"Lieu à préciser" }}</p>
+                    <p>{{ event.category.name }}</p>
+                </li>
+            {% empty %}
+                <li class="mt-4">Aucun événement à venir pour le moment.</li>
+            {% endfor %}
+        </ul>
+    </section>
+{% endblock %}
