@@ -1,0 +1,46 @@
+{% extends "catalogue/base.html" %}
+
+{% block title %}{{ event.title }}{% endblock %}
+
+{% block content %}
+    <section class="event-detail">
+        <a href="{% url 'events' %}" class="event-detail__back">
+            <span aria-hidden="true">←</span> Retour aux événements
+        </a>
+
+        <article class="event-detail__card">
+            <header class="event-detail__header">
+                <p class="event-detail__category">{{ event.category.name }}</p>
+                <h1 class="event-detail__title">{{ event.title }}</h1>
+            </header>
+
+            <div class="event-detail__content">
+                <section class="event-detail__description">
+                    <h2>Description</h2>
+                    <div class="event-detail__description-text">
+                        {{ event.description|linebreaks }}
+                    </div>
+                </section>
+
+                <dl class="event-detail__facts">
+                    <div class="event-detail__fact">
+                        <dt>Date</dt>
+                        <dd>{{ event.date|date:"d/m/Y à H:i" }}</dd>
+                    </div>
+                    <div class="event-detail__fact">
+                        <dt>Lieu</dt>
+                        <dd>{{ event.location|default:"Lieu à préciser" }}</dd>
+                    </div>
+                    <div class="event-detail__fact">
+                        <dt>Organisateur</dt>
+                        <dd>{{ event.organizer.name }}</dd>
+                    </div>
+                    <div class="event-detail__fact">
+                        <dt>Nombre de places</dt>
+                        <dd>{{ event.capacity }} place{{ event.capacity|pluralize }}</dd>
+                    </div>
+                </dl>
+            </div>
+        </article>
+    </section>
+{% endblock %}

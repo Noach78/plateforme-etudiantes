@@ -9,7 +9,7 @@
         <ul class="mt-4">
             {% for event in events %}
                 <li class="bg-white rounded-lg p-3.5 mt-4">
-                    <h2 class="font-semibold">{{ event.title }}</h2>
+                    <a href="/evenements/{{ event.id }}" class="px-3 py-2 bg-primary-light rounded-lg border-t border-[#627159] shadow-md text-white block max-w-max mt-2"><h2 class="font-semibold" >{{ event.title }}</h2></a>
                     <p class="text-muted">{{ event.date|date:"d/m/Y H:i" }}</p>
                     <p>{{ event.location|default:"Lieu à préciser" }}</p>
                     <p>{{ event.category.name }}</p>
